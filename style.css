@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6ff;
+  color: #222;
+}
+
+header {
+  background: #171536;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #a99aff;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+nav a:hover {
+  color: #a99aff;
+}
+
+.hero {
+  min-height: 380px;
+  background: linear-gradient(120deg, #171536, #5542a8);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 6vw, 50px);
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #a99aff;
+  color: #171536;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+section {
+  padding: 55px 8%;
+}
+
+.heading {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 35px;
+  color: #171536;
+}
+
+.events {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 15px #00000012;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+}
+
+.emoji {
+  font-size: 45px;
+}
+
+.card h3 {
+  margin: 15px 0;
+  color: #5542a8;
+}
+
+.card p {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.about {
+  background: #e9e6ff;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  margin: 12px;
+}
+
+footer {
+  background: #171536;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+/* Responsive layout for mobile screens */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    margin: 7px;
+    font-size: 14px;
+  }
+
+  section {
+    padding: 40px 6%;
+  }
+}
